@@ -1,1 +1,1 @@
-https://then-homepage-bibliography-cycling.trycloudflare.com
+https://api.trycloudflare.com
